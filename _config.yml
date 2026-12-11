@@ -1,8 +1,32 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+# Datos principales del sitio
+title: Documentación Técnica - Alejo
+description: Guías y apuntes de administración de sistemas y redes
+author: Alejo
+lang: es
+
+# Configuración de dominio para Netlify (siempre baseurl vacío en dominio raíz)
+url: "https://actividad21-3A.netlify.app"
+baseurl: ""
+
+# Tema elegido (diferente al del ejercicio anterior)
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
-
+# Enlaces superiores de navegación externa
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  "Repositorio en GitHub":
+    - "https://github.com/Alejor07/actividad21-3A"
+
+# Pie de página personalizado
+footer_content: "Documentación técnica creada por Alejo — Actividad 2.1 (3A)"
+
+# Plugins compatibles con Netlify y Jekyll
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+# Archivos excluidos de la compilación
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
