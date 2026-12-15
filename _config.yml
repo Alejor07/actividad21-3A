@@ -1,7 +1,7 @@
 # Datos principales del sitio
-title: Documentación Técnica - Alejo
-description: Guías y apuntes de administración de sistemas y redes
-author: Alejo
+title: EcoTech Pulse - Alejo
+description: Noticias y actualidad sobre tecnología sostenible e impacto climático
+author: Alejo Ruiz
 lang: es
 
 # Configuración de dominio para Netlify (siempre baseurl vacío en dominio raíz)
@@ -11,13 +11,16 @@ baseurl: ""
 # Tema elegido (diferente al del ejercicio anterior)
 theme: just-the-docs
 
+# Esquema de color (opciones nativas: light, dark)
+color_scheme: light
+
 # Enlaces superiores de navegación externa
 aux_links:
   "Repositorio en GitHub":
     - "https://github.com/Alejor07/actividad21-3A"
 
 # Pie de página personalizado
-footer_content: "Documentación técnica creada por Alejo — Actividad 2.1 (3A)"
+footer_content: "Blog de Tecnología Sostenible creado por Alejo — Actividad 2.1 (3A)"
 
 # Plugins compatibles con Netlify y Jekyll
 plugins:
